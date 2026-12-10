@@ -1,3 +1,330 @@
+  <vuln vid="c9c0ae1a-f4d1-11f1-9b15-8447094a420f">
+    <topic>liboqs -- Multiple vulnerabilities</topic>
+    <affects>
+      <package>
+	<name>liboqs</name>
+	<range><lt>0.17.0</lt></range>
+      </package>
+    </affects>
+    <description>
+	<body xmlns="http://www.w3.org/1999/xhtml">
+	<p>The OpenQuantumProject reports:</p>
+	<blockquote cite="https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0">
+	  <ul>
+	    <li>thread-unsafe static rct_vf_ppair buffer in SNOVA AVX2 verify</li>
+	    <li>out-of-bounds read in SLH-DSA verification on a short signature</li>
+	    <li>missing signature length check in CROSS crypto_sign_verify</li>
+	    <li>out-of-bounds access in xmss_core_sign on secret key OID mismatch</li>
+	    <li>Locked the secret key in XMSS/XMSS^MT sigs_remaining</li>
+	    <li>Made LMS stateful signing fail closed and validated LMS parameter sets</li>
+	    <li>out-of-bounds read in hss_validate_signature_init</li>
+	    <li>out-of-bounds write in SHA-256 inc_blocks on a zero-block call</li>
+	    <li>undersized allocation in oqs_aes128_load_schedule_no_bitslice</li>
+	    <li>integer overflow in OQS_MEM_aligned_alloc size calculation</li>
+	  </ul>
+	</blockquote>
+	</body>
+    </description>
+    <references>
+      <url>https://github.com/open-quantum-safe/liboqs/releases/tag/0.17.0</url>
+    </references>
+    <dates>
+      <discovery>2026-12-09</discovery>
+      <entry>2026-12-10</entry>
+    </dates>
+  </vuln>
+
+  <vuln vid="661f38bc-f4b2-11f1-b4fe-274a4648f70a">
+    <topic>PHP composer -- Code execution via script commands in untrusted project</topic>
+    <affects>
+	<package>
+	  <name>php82-composer</name>
+	  <name>php83-composer</name>
+	  <name>php84-composer</name>
+	  <name>php85-composer</name>
+	  <name>php86-composer</name>
+	  <range><ge>2.9.6</ge><lt>2.11.4</lt></range>
+	</package>
+    </affects>
+    <description>
+	<body xmlns="http://www.w3.org/1999/xhtml">
+	<p>Composer Project reports:</p>
+	<blockquote cite="https://github.com/composer/composer/security/advisories/GHSA-9hpw-685q-356f">
+	  <p>Composer could run PHP code from a project even when it was run with --no-plugins and --no-scripts,
+	     the options meant to keep Composer from executing third-party code. This is local code execution in
+	     the context of the user running Composer. It requires that user to run Composer in a project directory
+	     whose files someone else controls. It is not remotely exploitable, and it can not be triggered by a
+	     dependency being installed: only the root composer.json of the project is involved.<br/>
+	     When a project's composer.json defines custom scripts, Composer registers them as commands. To do so
+	     it loaded the project's own classes to check whether a script points to a command class, and it did
+	     this without taking --no-scripts into account.</p>
+	</blockquote>
+	</body>
+    </description>
+    <references>
+      <url>https://github.com/composer/composer/releases/tag/2.11.4</url>
+      <url>https://github.com/composer/composer/security/advisories/GHSA-9hpw-685q-356f</url>
+    </references>
+    <dates>
+      <discovery>2026-12-09</discovery>
+      <entry>2026-12-10</entry>
+    </dates>
+  </vuln>
+
+  <vuln vid="3b103546-f4ac-11f1-b486-3c7c3fba4204">
+    <topic>Transmission BitTorrent client -- multiple vulnerabilities</topic>
+    <affects>
+	<package>
+	  <name>transmission</name>
+	  <range><lt>4.1.5</lt></range>
+	</package>
+    </affects>
+    <description>
+	<body xmlns="http://www.w3.org/1999/xhtml">
+	<p>Charles Kerr reports:</p>
+	<blockquote cite="https://github.com/transmission/transmission/releases/tag/4.1.5">
+	  <p>This is Transmission 4.1.5, a security and bugfix release. It fixes several
+	     security vulnerabilities, the most serious of which affects 32-bit builds.
+	     We are not aware of any of them being exploited, but we recommend that all
+	     users upgrade promptly, especially on 32-bit systems such as 32-bit Raspberry Pi
+	     OS and some NAS devices and routers. This release also fixes UI freezes in the
+	     macOS app and other bugs.</p>
+	  <ul>
+	    <li>GHSA-g78f-m68j-jpcj: Heap buffer overflow in magnet metadata exchange on 32-bit builds.</li>
+	    <li>GHSA-qf4r-2hpj-q78p: Remote crash via malformed data from a peer or web seed.</li>
+	    <li>GHSA-mg49-3ff7-v2jx: Denial of service in magnet metadata exchange.</li>
+	    <li>GHSA-mqww-q6jr-6r8w: Remote crash via DHT on 32-bit builds.</li>
+	    <li>GHSA-64w6-85q6-37g8: Remote memory exhaustion during magnet metadata download.</li>
+	    <li>GHSA-87jf-vg7p-vwjc: Crash from a malformed RPC request in builds with assertions enabled.</li>
+	  </ul>
+	</blockquote>
+	</body>
+    </description>
+    <references>
+      <url>https://github.com/transmission/transmission/releases/tag/4.1.5</url>
+      <url>https://github.com/transmission/transmission/security/advisories</url>
+      <url>https://github.com/transmission/transmission/security/advisories/GHSA-g78f-m68j-jpcj</url>
+      <url>https://github.com/transmission/transmission/security/advisories/GHSA-qf4r-2hpj-q78p</url>
+      <url>https://github.com/transmission/transmission/security/advisories/GHSA-mg49-3ff7-v2jx</url>
+      <url>https://github.com/transmission/transmission/security/advisories/GHSA-mqww-q6jr-6r8w</url>
+      <url>https://github.com/transmission/transmission/security/advisories/GHSA-64w6-85q6-37g8</url>
+      <url>https://github.com/transmission/transmission/security/advisories/GHSA-87jf-vg7p-vwjc</url>
+    </references>
+    <dates>
+      <discovery>2026-12-08</discovery>
+      <entry>2026-12-10</entry>
+    </dates>
+  </vuln>
+
+  <vuln vid="d7df3f2e-f456-11f1-8d35-618324248633">
+    <topic>www/apache24 -- Multiple vulnerabilities</topic>
+    <affects>
+      <package>
+	<name>apache24</name>
+	<range><lt>2.4.72</lt></range>
+      </package>
+    </affects>
+    <description>
+	<body xmlns="http://www.w3.org/1999/xhtml">
+	<p>The Apache httpd project reports:</p>
+	<blockquote cite="https://httpd.apache.org/security/vulnerabilities_24.html#2.4.72">
+	<p>Fixed in Apache HTTP Server 2.4.72:</p>
+	<ul>
+	  <li>CVE-2026-137827 (critical): mod_http2 RCE via host name
+	    lookups</li>
+	  <li>CVE-2026-121991 (important): mod_ssl: use after free affecting
+	    ssl_callback_SSLVerify with per-directory SSLVerifyClient</li>
+	  <li>CVE-2026-130807 (important): mod_ssl UAF in connection shutdown
+	    with HTTP/2</li>
+	  <li>CVE-2026-138782 (important): mod_http2 method pseudo-header NULL
+	    pointer dereference</li>
+	  <li>CVE-2026-141404 (important): mod_http2 assertion in stream
+	    setup</li>
+	  <li>CVE-2026-106165 (moderate): mod_ssl HTTP/2 per-location
+	    authentication bypass</li>
+	  <li>CVE-2026-128881 (moderate): mod_authn_socache race
+	    conditions</li>
+	  <li>CVE-2026-136280 (moderate): event MPM defer_linger_chain
+	    UAF</li>
+	  <li>CVE-2026-137884 (moderate): mod_http2 mmap() use-after-free</li>
+	  <li>CVE-2026-58577 (low): mod_http2 Use-After-Free in nghttp2
+	    user_data</li>
+	  <li>CVE-2026-130902 (low): htcacheclean escalation of
+	    privileges</li>
+	  <li>CVE-2026-135118 (low): mod_authnz_ldap incorrect authorization
+	    with "AuthLDAPCompareDNOnServer ON" and "Require ldap-dn"</li>
+	  <li>CVE-2026-138785 (low): mod_http2 race condition in
+	    allocator</li>
+	  <li>CVE-2026-140065 (low): mod_ssl per-directory SSLVerifyDepth
+	    bypass</li>
+	</ul>
+	</blockquote>
+	</body>
+    </description>
+    <references>
+      <cvename>CVE-2026-58577</cvename>
+      <cvename>CVE-2026-106165</cvename>
+      <cvename>CVE-2026-121991</cvename>
+      <cvename>CVE-2026-128881</cvename>
+      <cvename>CVE-2026-130807</cvename>
+      <cvename>CVE-2026-130902</cvename>
+      <cvename>CVE-2026-135118</cvename>
+      <cvename>CVE-2026-136280</cvename>
+      <cvename>CVE-2026-137827</cvename>
+      <cvename>CVE-2026-137884</cvename>
+      <cvename>CVE-2026-138782</cvename>
+      <cvename>CVE-2026-138785</cvename>
+      <cvename>CVE-2026-140065</cvename>
+      <cvename>CVE-2026-141404</cvename>
+      <url>https://httpd.apache.org/security/vulnerabilities_24.html#2.4.72</url>
+    </references>
+    <dates>
+      <discovery>2026-12-09</discovery>
+      <entry>2026-12-10</entry>
+    </dates>
+  </vuln>
+
+  <vuln vid="9793212f-f41d-11f1-98c4-04421a04139e">
+    <topic>rsyslog -- multiple vulnerabilities</topic>
+    <affects>
+      <package>
+	<name>rsyslog</name>
+	<name>rsyslog-mysql</name>
+	<name>rsyslog-pgsql</name>
+	<range><lt>8.2612.1</lt></range>
+      </package>
+    </affects>
+    <description>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+	<p>The rsyslog project reports:</p>
+	<blockquote cite="https://github.com/rsyslog/rsyslog/blob/v8.2612.1/ChangeLog">
+	  <ul>
+	    <li>omdtls: <code>tls.authmode="name"</code> and
+	    <code>"fingerprint"</code> validate the receiver certificate
+	    chain but do not bind the certificate to the expected name
+	    or fingerprint.  An attacker who can redirect DTLS traffic
+	    to a receiver with any certificate accepted by the
+	    configured CA may receive forwarded logs.</li>
+	    <li>imdtls: a remote client can stall the listener thread by
+	    leaving a DTLS handshake incomplete or a session idle,
+	    preventing other clients from being served.  A CA-signed
+	    client that is not a permitted peer can also bypass the
+	    <code>tls.permittedpeer</code> check by pacing the final
+	    handshake flight.</li>
+	    <li>imuxsock: with the special parser and
+	    <code>UseSysTimeStamp</code> enabled, a local sender can
+	    trigger an out-of-bounds write in the system-timestamp
+	    rewrite, and a separate one-byte out-of-bounds read in TAG
+	    parsing.</li>
+	    <li>A template that formats a crafted low-year RFC5424
+	    timestamp as a weekday name reads outside a 7-element
+	    array, allowing a remote, unauthenticated sender to crash
+	    rsyslogd.</li>
+	    <li>String and list templates with
+	    <code>option.json="on"</code> emit malformed JSON for
+	    field values consisting only of double quotes and
+	    backslashes.</li>
+	    <li>gtls driver: the <code>x509/name</code> check could take
+	    the text after a <code>CN=</code> sequence anywhere in the
+	    certificate subject, so a peer with a certificate from a
+	    trusted CA could be authenticated as any permitted peer
+	    name.</li>
+	    <li>Messages marked as discarded (for example by a UDP
+	    allowed-sender list with hostname or wildcard entries, or
+	    by parser errors) were still processed and written, allowing
+	    forged log entries and an out-of-bounds access that can
+	    crash rsyslogd.</li>
+	    <li>imklog: a second <code>&lt;PRI&gt;</code> inside kernel
+	    log text (e.g. in a process name) is trusted, letting a
+	    local user choose the facility and severity of
+	    kernel-tagged messages or have them dropped.  Control
+	    characters from kernel log text are also passed through
+	    unescaped, allowing terminal escape sequences to reach log
+	    files and terminals.</li>
+	  </ul>
+	</blockquote>
+      </body>
+    </description>
+    <references>
+      <cvename>CVE-2026-129829</cvename>
+      <cvename>CVE-2026-129830</cvename>
+      <cvename>CVE-2026-129836</cvename>
+      <cvename>CVE-2026-129837</cvename>
+      <cvename>CVE-2026-129839</cvename>
+      <cvename>CVE-2026-132145</cvename>
+      <cvename>CVE-2026-146717</cvename>
+      <cvename>CVE-2026-146718</cvename>
+      <cvename>CVE-2026-146723</cvename>
+      <cvename>CVE-2026-146724</cvename>
+      <url>https://github.com/rsyslog/rsyslog/security/advisories/GHSA-xrxr-7942-54fr</url>
+      <url>https://github.com/rsyslog/rsyslog/security/advisories/GHSA-jcrj-xmp8-8hqf</url>
+      <url>https://github.com/rsyslog/rsyslog/security/advisories/GHSA-4chq-f2r9-5jp8</url>
+      <url>https://github.com/rsyslog/rsyslog/security/advisories/GHSA-5pc2-f2v7-5w5p</url>
+      <url>https://github.com/rsyslog/rsyslog/security/advisories/GHSA-cg8j-rwxh-vrg3</url>
+      <url>https://github.com/rsyslog/rsyslog/security/advisories/GHSA-85fj-w7cw-38fv</url>
+      <url>https://github.com/rsyslog/rsyslog/security/advisories/GHSA-gp9m-f4cv-wxvg</url>
+      <url>https://github.com/rsyslog/rsyslog/security/advisories/GHSA-2j6x-gq6h-q426</url>
+      <url>https://github.com/rsyslog/rsyslog/security/advisories/GHSA-vj8g-x55g-mp3x</url>
+      <url>https://github.com/rsyslog/rsyslog/security/advisories/GHSA-pw82-9r22-hjqg</url>
+      <url>https://github.com/rsyslog/rsyslog/blob/v8.2612.1/ChangeLog</url>
+    </references>
+    <dates>
+      <discovery>2026-11-17</discovery>
+      <entry>2026-12-09</entry>
+    </dates>
+  </vuln>
+
+  <vuln vid="7151b390-f40f-11f1-98c4-04421a04139e">
+    <topic>librelp -- multiple vulnerabilities</topic>
+    <affects>
+      <package>
+	<name>librelp</name>
+	<range><lt>2.0.0</lt></range>
+      </package>
+    </affects>
+    <description>
+      <body xmlns="http://www.w3.org/1999/xhtml">
+	<p>The librelp project reports:</p>
+	<blockquote cite="https://github.com/rsyslog/librelp/blob/v2.0.0/ChangeLog">
+	  <p>TLS: a permitted-peer list was ignored when no
+	  <code>tls.authmode</code> was set.  If permitted peers were
+	  configured but <code>tls.authmode</code> was left at its
+	  default, librelp used anonymous TLS instead of checking the
+	  peer list (always with OpenSSL, and with GnuTLS when no own
+	  certificate was set).	 Any network peer could then connect
+	  to a listener and inject messages, and a client accepted any
+	  server.</p>
+	  <p>OpenSSL: a memory leak per connection when
+	  <code>tls.tlscfgcmd</code> is set.  An
+	  <code>SSL_CONF_CTX</code> was allocated and never freed for
+	  every accepted connection and every client connect.  Any
+	  host that can reach a listener can grow its memory use by
+	  opening connections, without credentials and without
+	  completing the TLS handshake.</p>
+	  <p>Server: reverse DNS lookups blocked the event loop.  With
+	  DNS lookups enabled (the rsyslog <code>imrelp</code>
+	  default), the host name of each new connection was resolved
+	  in the single event loop thread.  A peer whose PTR records
+	  do not answer could stall RELP reception for all senders for
+	  about ten seconds per connection.</p>
+	</blockquote>
+      </body>
+    </description>
+    <references>
+      <cvename>CVE-2026-146709</cvename>
+      <cvename>CVE-2026-146710</cvename>
+      <cvename>CVE-2026-146711</cvename>
+      <url>https://github.com/rsyslog/librelp/security/advisories/GHSA-8pw7-jx9p-rrp7</url>
+      <url>https://github.com/rsyslog/librelp/security/advisories/GHSA-p489-3798-m6fx</url>
+      <url>https://github.com/rsyslog/librelp/security/advisories/GHSA-w3p8-4q7g-cj6v</url>
+      <url>https://github.com/rsyslog/librelp/blob/v2.0.0/ChangeLog</url>
+    </references>
+    <dates>
+      <discovery>2026-12-08</discovery>
+      <entry>2026-12-09</entry>
+    </dates>
+  </vuln>
+
   <vuln vid="63c0c1d1-4621-4af5-a7e4-b7e3fd8cf431">
     <topic>Unbound -- Multiple vulnerabilities</topic>
     <affects>
