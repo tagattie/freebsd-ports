@@ -1,5 +1,5 @@
 PORTNAME=	libghostty-vt
-DISTVERSION=	1.0.2
+DISTVERSION=	1.1.0
 CATEGORIES=	devel
 MASTER_SITES=	https://release.files.ghostty.org/${PORTNAME}/${DISTVERSION}/
 DISTFILES=	${DISTNAME}${EXTRACT_SUFX} \
@@ -25,7 +25,7 @@ PLIST_SUB=	SOVERSION_FULL=${DISTVERSION} \
 
 post-extract:
 	@${RMDIR} ${ZIG_DEPSDIR}
-	@${RLN} ${WRKDIR}/${DISTNAME}-deps ${ZIG_DEPSDIR}
+	@${MV} ${WRKDIR}/${DISTNAME}-deps ${ZIG_DEPSDIR}
 
 do-test:
 	cd ${WRKSRC} && \
