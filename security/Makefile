@@ -349,6 +349,7 @@
     SUBDIR += linux-c7-openssl-devel
     SUBDIR += linux-c7-p11-kit
     SUBDIR += linux-c7-trousers
+    SUBDIR += linux-nessus
     SUBDIR += linux-rl9-ca-certificates
     SUBDIR += linux-rl9-cyrus-sasl2
     SUBDIR += linux-rl9-gnupg
@@ -838,6 +839,7 @@
     SUBDIR += pgpdump
     SUBDIR += pgpgpg
     SUBDIR += pgpin
+    SUBDIR += php-lbuchs-webauthn
     SUBDIR += php-mcrypt
     SUBDIR += php82-filter
     SUBDIR += php82-sodium
@@ -913,6 +915,7 @@
     SUBDIR += py-blake3
     SUBDIR += py-btchip-python
     SUBDIR += py-cart
+    SUBDIR += py-casbin
     SUBDIR += py-cerealizer
     SUBDIR += py-cert-human
     SUBDIR += py-certbot
