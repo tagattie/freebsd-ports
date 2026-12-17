@@ -1088,8 +1088,8 @@
     SUBDIR += ikos
     SUBDIR += imake
     SUBDIR += immanent-checker
-    SUBDIR += impeccable
     SUBDIR += immer
+    SUBDIR += impeccable
     SUBDIR += imtui
     SUBDIR += include-what-you-use
     SUBDIR += indi
@@ -4451,6 +4451,7 @@
     SUBDIR += priv_wrapper
     SUBDIR += prjpeppercorn113
     SUBDIR += prjpeppercorn114
+    SUBDIR += prjpeppercorn115
     SUBDIR += projectcenter
     SUBDIR += prometheus-cpp
     SUBDIR += protobuf
@@ -5866,6 +5867,7 @@
     SUBDIR += py-pure-sasl
     SUBDIR += py-purl
     SUBDIR += py-py
+    SUBDIR += py-py-build-cmake
     SUBDIR += py-py-deviceid
     SUBDIR += py-py-key-value-aio
     SUBDIR += py-py-partiql-parser
@@ -6118,6 +6120,7 @@
     SUBDIR += py-python-ptrace
     SUBDIR += py-python-rapidjson
     SUBDIR += py-python-sbom
+    SUBDIR += py-python-sbom-backend
     SUBDIR += py-python-semantic-release
     SUBDIR += py-python-socketio
     SUBDIR += py-python-statsd

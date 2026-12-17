@@ -1821,6 +1821,7 @@
     SUBDIR += py-tree-sitter-language-pack
     SUBDIR += py-ttp
     SUBDIR += py-ttp-templates
+    SUBDIR += py-turbohtml
     SUBDIR += py-typogrify
     SUBDIR += py-typst
     SUBDIR += py-uc-micro-py
@@ -2305,6 +2306,7 @@
     SUBDIR += vbindiff
     SUBDIR += ve-hunspell
     SUBDIR += vgrep
+    SUBDIR += vimcat
     SUBDIR += vss-text
     SUBDIR += wa-aspell
     SUBDIR += wa-hunspell
