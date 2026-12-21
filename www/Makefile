@@ -2176,6 +2176,7 @@
     SUBDIR += restbed
     SUBDIR += restinio
     SUBDIR += retawq
+    SUBDIR += rspack-binding
     SUBDIR += rss-bridge
     SUBDIR += rsskit
     SUBDIR += rssroll
@@ -2242,7 +2243,6 @@
     SUBDIR += rubygem-cal-heatmap-rails
     SUBDIR += rubygem-carrierwave
     SUBDIR += rubygem-carrierwave-gitlab
-    SUBDIR += rubygem-carrierwave1
     SUBDIR += rubygem-cgi
     SUBDIR += rubygem-cgi_multipart_eof_fix
     SUBDIR += rubygem-chosen-rails
