@@ -916,6 +916,7 @@
     SUBDIR += gitty
     SUBDIR += gitu
     SUBDIR += gitui
+    SUBDIR += gklib
     SUBDIR += glab
     SUBDIR += glab-tui
     SUBDIR += glade
@@ -4461,7 +4462,6 @@
     SUBDIR += protobuf-go
     SUBDIR += protobuf-java
     SUBDIR += protobuf25
-    SUBDIR += protobuf3
     SUBDIR += protoc-gen-go-grpc
     SUBDIR += prototool
     SUBDIR += protovalidate
