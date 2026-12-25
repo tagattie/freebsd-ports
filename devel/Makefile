@@ -897,6 +897,7 @@
     SUBDIR += gitaly
     SUBDIR += gitea-act_runner
     SUBDIR += gitea-cli
+    SUBDIR += gitea-runner
     SUBDIR += gitg
     SUBDIR += github-act-runner
     SUBDIR += github-backup-utils
@@ -5661,7 +5662,6 @@
     SUBDIR += py-optype
     SUBDIR += py-orca
     SUBDIR += py-ordered-set
-    SUBDIR += py-ordereddict
     SUBDIR += py-orderedmultidict
     SUBDIR += py-orderly-set
     SUBDIR += py-orjson
