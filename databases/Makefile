@@ -500,6 +500,7 @@
     SUBDIR += p5-SQL-Interp
     SUBDIR += p5-SQL-Maker
     SUBDIR += p5-SQL-NamedPlaceholder
+    SUBDIR += p5-SQL-QueryMaker
     SUBDIR += p5-SQL-ReservedWords
     SUBDIR += p5-SQL-SplitStatement
     SUBDIR += p5-SQL-Statement
@@ -969,7 +970,6 @@
     SUBDIR += redis74
     SUBDIR += redis810
     SUBDIR += redis82
-    SUBDIR += redis84
     SUBDIR += redis86
     SUBDIR += redis88
     SUBDIR += redis_exporter

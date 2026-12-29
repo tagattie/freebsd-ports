@@ -4142,7 +4142,6 @@ sysutils/shim||2025-02-22|Has expired: upstream has been inactive for 10 years a
 devel/py-python-gilt|devel/gilt|2025-02-23|Project switched language from python to go
 textproc/uim-gtk|textproc/uim-gtk2|2025-02-23|Rename with versioned suffix
 x11-toolkits/scenefx|x11-toolkits/scenefx02|2025-02-25|Renamed to match versioned API
-textproc/rubygem-rexml-gitlab|textproc/rubygem-rexml|2025-02-25|Use textproc/rubygem-rexml
 www/kdsoap@qt5||2025-02-26|Qt5 flavor is no longer needed
 www/kdsoap@qt6|www/kdsoap|2025-02-26|Unflavorize; only Qt6 support is needed
 net/drive||2025-02-28|Remove expired port
@@ -6018,3 +6017,6 @@ devel/llvm16||2026-12-25|Has expired: Dependencies removed or deprecated
 devel/llvm15||2026-12-25|Has expired: Dependencies removed or deprecated
 sysutils/istio||2026-12-27|Remove obsoleted port
 misc/bun-decompile||2026-12-27|Remove because it disappeared from the npmjs registry
+www/p5-Geo-Caching||2026-12-28|Has expired: Scrapes a geocaching.com login form that no longer exists
+math/spar||2026-12-28|Has expired: Calculator evaluates 1+1 as 1 and ignores all options, upstream dead since 2001, use bc(1) or math/calc instead
+databases/redis84|databases/redis|2026-12-28|Has expired: Upstream END of life reached on 2026-08-10

@@ -81,8 +81,10 @@
     SUBDIR += badwolf
     SUBDIR += baikal
     SUBDIR += bareos-webui
+    SUBDIR += bareos-webui-vue
     SUBDIR += bareos23-webui
     SUBDIR += bareos24-webui
+    SUBDIR += bareos25-webui
     SUBDIR += beehive
     SUBDIR += bluefish
     SUBDIR += bombadillo
@@ -944,7 +946,6 @@
     SUBDIR += p5-FurlX-Coro
     SUBDIR += p5-Gantry
     SUBDIR += p5-Gazelle
-    SUBDIR += p5-Geo-Caching
     SUBDIR += p5-Google-Search
     SUBDIR += p5-Gungho
     SUBDIR += p5-GunghoX-FollowLinks
@@ -2551,6 +2552,7 @@
     SUBDIR += rubygem-rdf
     SUBDIR += rubygem-rdf-normalize
     SUBDIR += rubygem-redcloth
+    SUBDIR += rubygem-redcloth-gitlab
     SUBDIR += rubygem-redis-rack
     SUBDIR += rubygem-redis-rack-gitlab
     SUBDIR += rubygem-redis-rack2
