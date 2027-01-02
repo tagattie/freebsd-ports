@@ -272,7 +272,6 @@
     SUBDIR += keyprint
     SUBDIR += keysmith
     SUBDIR += keyward
-    SUBDIR += kf5-kdesu
     SUBDIR += kf6-kdesu
     SUBDIR += kgpg
     SUBDIR += klee
@@ -446,11 +445,11 @@
     SUBDIR += op
     SUBDIR += open-vulnerability-cli
     SUBDIR += openbao
+    SUBDIR += openbao-plugin-auth-github
     SUBDIR += openbsm
     SUBDIR += openca-ocspd
     SUBDIR += openconnect
     SUBDIR += openconnect-freebsd-daemon
-    SUBDIR += openconnect-gui
     SUBDIR += opencryptoki
     SUBDIR += openct
     SUBDIR += opendoas
@@ -790,7 +789,6 @@
     SUBDIR += pam_script
     SUBDIR += pam_search_list
     SUBDIR += pam_ssh_agent
-    SUBDIR += pam_ssh_agent_auth
     SUBDIR += pam_u2f
     SUBDIR += pam_worker
     SUBDIR += pam_yubico

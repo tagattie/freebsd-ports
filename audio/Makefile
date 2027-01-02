@@ -224,7 +224,6 @@
     SUBDIR += goattracker
     SUBDIR += gogglesmm
     SUBDIR += gonic
-    SUBDIR += goobox
     SUBDIR += gramofile
     SUBDIR += grip
     SUBDIR += gsequencer
@@ -346,7 +345,6 @@
     SUBDIR += libcanberra-pulse
     SUBDIR += libcdaudio
     SUBDIR += libconvolve
-    SUBDIR += libcoverart
     SUBDIR += libdiscid
     SUBDIR += libdjinterop
     SUBDIR += libdssialsacompat
@@ -843,7 +841,6 @@
     SUBDIR += vimpc
     SUBDIR += virtual_oss
     SUBDIR += virtual_oss_bluetooth
-    SUBDIR += virtual_oss_ctl
     SUBDIR += virtual_oss_equalizer
     SUBDIR += virtual_oss_sndio
     SUBDIR += visp-go

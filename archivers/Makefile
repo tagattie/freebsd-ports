@@ -48,7 +48,6 @@
     SUBDIR += hlextract
     SUBDIR += innoextract
     SUBDIR += javatar
-    SUBDIR += kf5-karchive
     SUBDIR += kf6-karchive
     SUBDIR += kzip
     SUBDIR += laszip
@@ -295,7 +294,6 @@
     SUBDIR += upx
     SUBDIR += urbackup-client
     SUBDIR += urbackup-server
-    SUBDIR += v1541commander
     SUBDIR += vbz-compression
     SUBDIR += xarchive
     SUBDIR += xarchiver

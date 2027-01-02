@@ -60,7 +60,6 @@
     SUBDIR += alizams
     SUBDIR += aloadimage
     SUBDIR += alpng
-    SUBDIR += ampasACES-container
     SUBDIR += ampasCTL
     SUBDIR += animorph
     SUBDIR += ansilove
@@ -116,7 +115,6 @@
     SUBDIR += charls
     SUBDIR += cimg
     SUBDIR += clang-uml
-    SUBDIR += cloudcompare
     SUBDIR += clutter
     SUBDIR += clutter-gtk3
     SUBDIR += cluttermm
@@ -136,6 +134,7 @@
     SUBDIR += curtail
     SUBDIR += cuttlefish
     SUBDIR += cxxplot
+    SUBDIR += cycles
     SUBDIR += d2
     SUBDIR += darktable
     SUBDIR += dataplot
@@ -169,7 +168,6 @@
     SUBDIR += drm-kmod
     SUBDIR += drm-latest-kmod
     SUBDIR += drm_info
-    SUBDIR += dspdfviewer
     SUBDIR += dssim
     SUBDIR += duhdraw
     SUBDIR += durdraw
@@ -225,9 +223,7 @@
     SUBDIR += fortytwo
     SUBDIR += fotocx
     SUBDIR += founts
-    SUBDIR += fracplanet
     SUBDIR += fractgen
-    SUBDIR += fraqtive
     SUBDIR += freeglut
     SUBDIR += freehep-graphics2d
     SUBDIR += freehep-graphicsbase
@@ -422,10 +418,6 @@
     SUBDIR += kdegraphics-thumbnailers
     SUBDIR += kdiagram-qt6
     SUBDIR += kealib
-    SUBDIR += kf5-kimageformats
-    SUBDIR += kf5-kplotting
-    SUBDIR += kf5-kquickcharts
-    SUBDIR += kf5-prison
     SUBDIR += kf6-kimageformats
     SUBDIR += kf6-kplotting
     SUBDIR += kf6-kquickcharts
@@ -436,7 +428,6 @@
     SUBDIR += khronos-texture
     SUBDIR += kimageannotator
     SUBDIR += kimagemapeditor
-    SUBDIR += klatexformula
     SUBDIR += kludge3d
     SUBDIR += kmscube
     SUBDIR += knotter
@@ -895,7 +886,6 @@
     SUBDIR += poppler
     SUBDIR += poppler-data
     SUBDIR += poppler-glib
-    SUBDIR += poppler-qt5
     SUBDIR += poppler-qt6
     SUBDIR += poppler-utils
     SUBDIR += poselib
@@ -1060,7 +1050,6 @@
     SUBDIR += py-pyrsgis
     SUBDIR += py-pytesseract
     SUBDIR += py-python-barcode
-    SUBDIR += py-python-poppler-qt5
     SUBDIR += py-pyvips
     SUBDIR += py-pyvista
     SUBDIR += py-pyvista-validation
@@ -1279,7 +1268,6 @@
     SUBDIR += tif22pnm
     SUBDIR += tiff
     SUBDIR += tifmerge
-    SUBDIR += tikzit
     SUBDIR += tiled
     SUBDIR += timeless
     SUBDIR += timg

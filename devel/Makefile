@@ -217,8 +217,6 @@
     SUBDIR += appstream-glib
     SUBDIR += appstream-qt
     SUBDIR += apr1
-    SUBDIR += arcanist
-    SUBDIR += arcanist-lib
     SUBDIR += arduino
     SUBDIR += arduino-avrdude
     SUBDIR += arduino-bsd-mk
@@ -679,7 +677,6 @@
     SUBDIR += efl
     SUBDIR += egypt
     SUBDIR += eiffelstudio
-    SUBDIR += electron41
     SUBDIR += electron42
     SUBDIR += electron43
     SUBDIR += electron44
@@ -693,7 +690,6 @@
     SUBDIR += elfutils
     SUBDIR += elm-format
     SUBDIR += emacs-lsp-booster
-    SUBDIR += embb
     SUBDIR += emscripten
     SUBDIR += enkits
     SUBDIR += entt
@@ -707,7 +703,6 @@
     SUBDIR += esbuild
     SUBDIR += estd
     SUBDIR += etcd
-    SUBDIR += etcd34
     SUBDIR += etcd35
     SUBDIR += etcd36
     SUBDIR += etcd37
@@ -1106,7 +1101,6 @@
     SUBDIR += iniparser
     SUBDIR += initutil
     SUBDIR += inja
-    SUBDIR += injeqt
     SUBDIR += intel-graphics-compiler
     SUBDIR += interactive_rebase_tool
     SUBDIR += intervaltree
@@ -1193,32 +1187,6 @@
     SUBDIR += kdevelop-pg-qt
     SUBDIR += kdsingleapplication
     SUBDIR += kerl
-    SUBDIR += kf5-kauth
-    SUBDIR += kf5-kbookmarks
-    SUBDIR += kf5-kcmutils
-    SUBDIR += kf5-kconfig
-    SUBDIR += kf5-kcoreaddons
-    SUBDIR += kf5-kcrash
-    SUBDIR += kf5-kdbusaddons
-    SUBDIR += kf5-kdeclarative
-    SUBDIR += kf5-kdoctools
-    SUBDIR += kf5-kfilemetadata
-    SUBDIR += kf5-ki18n
-    SUBDIR += kf5-kidletime
-    SUBDIR += kf5-kio
-    SUBDIR += kf5-kitemmodels
-    SUBDIR += kf5-knewstuff
-    SUBDIR += kf5-knotifications
-    SUBDIR += kf5-knotifyconfig
-    SUBDIR += kf5-kpackage
-    SUBDIR += kf5-kparts
-    SUBDIR += kf5-kpeople
-    SUBDIR += kf5-kpty
-    SUBDIR += kf5-kservice
-    SUBDIR += kf5-ktexteditor
-    SUBDIR += kf5-kunitconversion
-    SUBDIR += kf5-solid
-    SUBDIR += kf5-threadweaver
     SUBDIR += kf6-extra-cmake-modules
     SUBDIR += kf6-kapidox
     SUBDIR += kf6-kauth
@@ -1641,7 +1609,6 @@
     SUBDIR += linux_libusb
     SUBDIR += linuxapi
     SUBDIR += listserialc
-    SUBDIR += liteide
     SUBDIR += llama.el
     SUBDIR += llbuild
     SUBDIR += lldb-mi
@@ -4495,7 +4462,6 @@
     SUBDIR += py-aioapns
     SUBDIR += py-aioboto3
     SUBDIR += py-aiobotocore
-    SUBDIR += py-aiocache
     SUBDIR += py-aiofile
     SUBDIR += py-aiofiles
     SUBDIR += py-aiohttp-apispec
@@ -5980,6 +5946,7 @@
     SUBDIR += py-pytest-arraydiff
     SUBDIR += py-pytest-asyncio
     SUBDIR += py-pytest-azurepipelines
+    SUBDIR += py-pytest-base-url
     SUBDIR += py-pytest-benchmark
     SUBDIR += py-pytest-black
     SUBDIR += py-pytest-black-multipy
@@ -6031,6 +5998,7 @@
     SUBDIR += py-pytest-nunit
     SUBDIR += py-pytest-order
     SUBDIR += py-pytest-parallel
+    SUBDIR += py-pytest-playwright
     SUBDIR += py-pytest-plus
     SUBDIR += py-pytest-postgresql
     SUBDIR += py-pytest-pretty
@@ -6263,7 +6231,6 @@
     SUBDIR += py-setuptools58
     SUBDIR += py-setuptools_git_ls_files
     SUBDIR += py-setuptools_hg
-    SUBDIR += py-setuptools_scm7
     SUBDIR += py-setuptools_scm_git_archive
     SUBDIR += py-sexpdata
     SUBDIR += py-sgmllib3k
@@ -6415,7 +6382,6 @@
     SUBDIR += py-tree-sitter-css
     SUBDIR += py-tree-sitter-go
     SUBDIR += py-tree-sitter-javascript
-    SUBDIR += py-tree-sitter-languages
     SUBDIR += py-tree-sitter-python
     SUBDIR += py-tree-sitter-regex
     SUBDIR += py-tree-sitter-sql
@@ -8835,7 +8801,6 @@
     SUBDIR += subprocess
     SUBDIR += subprocess.h
     SUBDIR += subversion
-    SUBDIR += subversion-book
     SUBDIR += subversion-lts
     SUBDIR += subversive
     SUBDIR += sunpromake
@@ -8843,7 +8808,6 @@
     SUBDIR += sv
     SUBDIR += svk
     SUBDIR += svn2git
-    SUBDIR += svn_load_dirs
     SUBDIR += svntrac
     SUBDIR += swank-clojure
     SUBDIR += swig

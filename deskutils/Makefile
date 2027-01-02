@@ -169,14 +169,11 @@
     SUBDIR += lumina-fileinfo
     SUBDIR += lumina-fm
     SUBDIR += lumina-mediaplayer
-    SUBDIR += lumina-pdf
     SUBDIR += lumina-photo
     SUBDIR += lumina-screenshot
     SUBDIR += lumina-textedit
     SUBDIR += lxqt-clip
     SUBDIR += lxqt-notificationd
-    SUBDIR += maliit-framework
-    SUBDIR += maliit-keyboard
     SUBDIR += mate-indicator-applet
     SUBDIR += mate-notification-daemon
     SUBDIR += mate-utils
@@ -249,7 +246,6 @@
     SUBDIR += qmd
     SUBDIR += qmediamanager
     SUBDIR += qownnotes
-    SUBDIR += qtfeedback
     SUBDIR += readur
     SUBDIR += recoll
     SUBDIR += rednotebook

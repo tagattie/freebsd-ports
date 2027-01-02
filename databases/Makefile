@@ -115,8 +115,6 @@
     SUBDIR += jlog
     SUBDIR += jrobin
     SUBDIR += kbibtex
-    SUBDIR += kdb
-    SUBDIR += kexi
     SUBDIR += keydb
     SUBDIR += kividb
     SUBDIR += kyotocabinet
@@ -209,8 +207,6 @@
     SUBDIR += mysql2610-client
     SUBDIR += mysql2610-server
     SUBDIR += mysql2pgsql
-    SUBDIR += mysql80-client
-    SUBDIR += mysql80-server
     SUBDIR += mysql84-client
     SUBDIR += mysql84-server
     SUBDIR += mysql97-client
@@ -823,9 +819,6 @@
     SUBDIR += py-flask-sqlalchemy30
     SUBDIR += py-gdbm
     SUBDIR += py-geoalchemy2
-    SUBDIR += py-harlequin
-    SUBDIR += py-harlequin-mysql
-    SUBDIR += py-harlequin-postgres
     SUBDIR += py-hiredis
     SUBDIR += py-influxdb
     SUBDIR += py-kyotocabinet

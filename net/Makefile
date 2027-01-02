@@ -49,7 +49,6 @@
     SUBDIR += avahi-gtk3
     SUBDIR += avahi-header
     SUBDIR += avahi-libdns
-    SUBDIR += avahi-qt5
     SUBDIR += avahi-sharp
     SUBDIR += aws-ec2-imdsv2-get
     SUBDIR += axa
@@ -324,12 +323,6 @@
     SUBDIR += kea-devel
     SUBDIR += keama
     SUBDIR += keycloak
-    SUBDIR += kf5-kcalendarcore
-    SUBDIR += kf5-kcontacts
-    SUBDIR += kf5-kdav
-    SUBDIR += kf5-kholidays
-    SUBDIR += kf5-kxmlrpcclient
-    SUBDIR += kf5-syndication
     SUBDIR += kf6-kcalendarcore
     SUBDIR += kf6-kcontacts
     SUBDIR += kf6-kdav
@@ -361,7 +354,6 @@
     SUBDIR += kube-apiserver
     SUBDIR += kube-controller-manager
     SUBDIR += kube-scheduler
-    SUBDIR += l2tpd
     SUBDIR += ladvd
     SUBDIR += lambdamoo
     SUBDIR += latd
@@ -518,7 +510,6 @@
     SUBDIR += nats-nkeys
     SUBDIR += nats-nsc
     SUBDIR += nats-server
-    SUBDIR += nats-streaming-server
     SUBDIR += nats-surveyor
     SUBDIR += nats-top
     SUBDIR += nats-tui
@@ -965,7 +956,6 @@
     SUBDIR += pear-Net_Finger
     SUBDIR += pear-Net_Geo
     SUBDIR += pear-Net_GeoIP
-    SUBDIR += pear-Net_Growl
     SUBDIR += pear-Net_IDNA
     SUBDIR += pear-Net_IPv4
     SUBDIR += pear-Net_IPv6
@@ -1259,6 +1249,7 @@
     SUBDIR += revsocks
     SUBDIR += rfbproxy
     SUBDIR += rinetd
+    SUBDIR += ripe-goat
     SUBDIR += ripe-whois
     SUBDIR += rosenpass
     SUBDIR += rospo
@@ -1750,7 +1741,6 @@
     SUBDIR += wutil
     SUBDIR += x-cli
     SUBDIR += x11vnc
-    SUBDIR += x2goclient
     SUBDIR += x2goclient-cli
     SUBDIR += xapsd
     SUBDIR += xisp

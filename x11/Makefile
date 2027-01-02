@@ -192,18 +192,6 @@
     SUBDIR += keybinder-gtk3
     SUBDIR += keyboardcast
     SUBDIR += keynav
-    SUBDIR += kf5-frameworkintegration
-    SUBDIR += kf5-frameworks
-    SUBDIR += kf5-kactivities
-    SUBDIR += kf5-kactivities-stats
-    SUBDIR += kf5-kded
-    SUBDIR += kf5-kdelibs4support
-    SUBDIR += kf5-kglobalaccel
-    SUBDIR += kf5-kinit
-    SUBDIR += kf5-krunner
-    SUBDIR += kf5-kwayland
-    SUBDIR += kf5-kwindowsystem
-    SUBDIR += kf5-plasma-framework
     SUBDIR += kf6-frameworkintegration
     SUBDIR += kf6-frameworks
     SUBDIR += kf6-kded
@@ -366,7 +354,6 @@
     SUBDIR += p5-X11-XCB
     SUBDIR += p5-X11-Xlib
     SUBDIR += p5-XTerm-Conf
-    SUBDIR += pcdm
     SUBDIR += perwindowlayoutd
     SUBDIR += pipeglade
     SUBDIR += pixman
@@ -376,7 +363,6 @@
     SUBDIR += plasma6-kglobalacceld
     SUBDIR += plasma6-kscreen
     SUBDIR += plasma6-kwayland
-    SUBDIR += plasma6-kwayland-integration
     SUBDIR += plasma6-layer-shell-qt
     SUBDIR += plasma6-libkscreen
     SUBDIR += plasma6-libplasma
@@ -391,7 +377,6 @@
     SUBDIR += plasma6lts-kglobalacceld
     SUBDIR += plasma6lts-kscreen
     SUBDIR += plasma6lts-kwayland
-    SUBDIR += plasma6lts-kwayland-integration
     SUBDIR += plasma6lts-layer-shell-qt
     SUBDIR += plasma6lts-libkscreen
     SUBDIR += plasma6lts-libplasma
@@ -413,15 +398,12 @@
     SUBDIR += py-nwg-displays
     SUBDIR += py-pyautogui
     SUBDIR += py-pynput
-    SUBDIR += py-pyscreenshot
     SUBDIR += py-pyscreeze
     SUBDIR += py-python-xapp
-    SUBDIR += py-pyvirtualdisplay
     SUBDIR += py-screeninfo
     SUBDIR += py-waypaper
     SUBDIR += py-xcffib
     SUBDIR += py-xdot
-    SUBDIR += qimageblitz
     SUBDIR += qt5-qev
     SUBDIR += qt5-x11extras
     SUBDIR += qterminal
@@ -517,7 +499,6 @@
     SUBDIR += walker
     SUBDIR += wallutils
     SUBDIR += watershot
-    SUBDIR += waveterm
     SUBDIR += way-displays
     SUBDIR += waybar
     SUBDIR += waycheck

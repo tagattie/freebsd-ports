@@ -36,7 +36,6 @@
     SUBDIR += binbloom
     SUBDIR += binclock
     SUBDIR += binocle
-    SUBDIR += biosfont-demos
     SUBDIR += birthday
     SUBDIR += blogwatcher
     SUBDIR += bogosort
@@ -62,6 +61,7 @@
     SUBDIR += cloc
     SUBDIR += clpbar
     SUBDIR += code2prompt
+    SUBDIR += codewhale
     SUBDIR += codex
     SUBDIR += colibri
     SUBDIR += colortail
@@ -235,6 +235,7 @@
     SUBDIR += iselect
     SUBDIR += iso-codes
     SUBDIR += jargon
+    SUBDIR += jcode
     SUBDIR += jojodiff
     SUBDIR += json-tui
     SUBDIR += kbdscan
@@ -243,7 +244,6 @@
     SUBDIR += kdeedu-data
     SUBDIR += kdeutils
     SUBDIR += kenny
-    SUBDIR += kf5-purpose
     SUBDIR += kf6-purpose
     SUBDIR += kgeography
     SUBDIR += kimi-code
@@ -545,7 +545,6 @@
     SUBDIR += py-ibm-watsonx-ai
     SUBDIR += py-icoextract
     SUBDIR += py-immich-model
-    SUBDIR += py-insightface
     SUBDIR += py-instructor
     SUBDIR += py-ipyfastscape
     SUBDIR += py-jiwer
@@ -739,7 +738,6 @@
     SUBDIR += py-xgrammar
     SUBDIR += pyobd
     SUBDIR += pytorch
-    SUBDIR += qbrew
     SUBDIR += qlas
     SUBDIR += qlcplus
     SUBDIR += qman

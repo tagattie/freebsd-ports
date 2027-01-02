@@ -121,9 +121,6 @@
     SUBDIR += bchunk
     SUBDIR += beadm
     SUBDIR += beats8
-    SUBDIR += beats91
-    SUBDIR += beats92
-    SUBDIR += beats93
     SUBDIR += beats94
     SUBDIR += beats95
     SUBDIR += beats96
@@ -134,7 +131,6 @@
     SUBDIR += bhyvemgr
     SUBDIR += bhyvemgrd
     SUBDIR += bin
-    SUBDIR += biosfont
     SUBDIR += bkpupsd
     SUBDIR += bksh
     SUBDIR += bkt
@@ -638,8 +634,6 @@
     SUBDIR += kdialog
     SUBDIR += keyboard-daemon
     SUBDIR += keyd
-    SUBDIR += kf5-baloo
-    SUBDIR += kf5-kwallet
     SUBDIR += kf6-baloo
     SUBDIR += kf6-kuserfeedback
     SUBDIR += kf6-kwallet
@@ -712,9 +706,6 @@
     SUBDIR += logrotate
     SUBDIR += logstalgia
     SUBDIR += logstash8
-    SUBDIR += logstash91
-    SUBDIR += logstash92
-    SUBDIR += logstash93
     SUBDIR += logstash94
     SUBDIR += logstash95
     SUBDIR += logstash96
@@ -988,7 +979,6 @@
     SUBDIR += patchelf
     SUBDIR += pax-utils
     SUBDIR += pbimaker
-    SUBDIR += pc-networkmanager
     SUBDIR += pcapfix
     SUBDIR += pciutils
     SUBDIR += pcpustat
@@ -1203,7 +1193,6 @@
     SUBDIR += qjail54
     SUBDIR += qlogtools
     SUBDIR += qmk_hid
-    SUBDIR += qsudo
     SUBDIR += qt5-qtdiag
     SUBDIR += qt5-qtpaths
     SUBDIR += qt5-qtplugininfo
@@ -1487,7 +1476,6 @@
     SUBDIR += tailspin
     SUBDIR += tarbsd-builder
     SUBDIR += tarsnap
-    SUBDIR += tarsnap-gui
     SUBDIR += tarsnap-periodic
     SUBDIR += tartarus
     SUBDIR += taws
@@ -1508,6 +1496,7 @@
     SUBDIR += testdisk
     SUBDIR += tflint
     SUBDIR += thefish
+    SUBDIR += thunar-disk-usage-plugin
     SUBDIR += tiempo
     SUBDIR += timelimit
     SUBDIR += timemon
@@ -1533,7 +1522,6 @@
     SUBDIR += treetop
     SUBDIR += triton
     SUBDIR += truenas-mcp
-    SUBDIR += trueos-libqt5
     SUBDIR += try-rs
     SUBDIR += ts
     SUBDIR += tty-clock

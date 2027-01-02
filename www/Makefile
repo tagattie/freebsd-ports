@@ -212,7 +212,6 @@
     SUBDIR += forgejo
     SUBDIR += forgejo-lts
     SUBDIR += forgejo15
-    SUBDIR += forgejo16
     SUBDIR += forgejo17
     SUBDIR += formication
     SUBDIR += foswiki
@@ -225,6 +224,7 @@
     SUBDIR += freeunit
     SUBDIR += freeunit-php
     SUBDIR += freeunit-python
+    SUBDIR += freshrss
     SUBDIR += fswiki
     SUBDIR += fusionpbx
     SUBDIR += g-cows
@@ -344,9 +344,6 @@
     SUBDIR += kcgi
     SUBDIR += kdsoap
     SUBDIR += kdsoap-ws-discovery-client
-    SUBDIR += kf5-khtml
-    SUBDIR += kf5-kjs
-    SUBDIR += kf5-kjsembed
     SUBDIR += kineto
     SUBDIR += kiwix-tools
     SUBDIR += ladybird
@@ -443,7 +440,6 @@
     SUBDIR += mod_auth_gssapi
     SUBDIR += mod_auth_kerb2
     SUBDIR += mod_auth_mellon
-    SUBDIR += mod_auth_mysql2
     SUBDIR += mod_auth_mysql_another
     SUBDIR += mod_auth_openidc
     SUBDIR += mod_auth_pam2
@@ -462,7 +458,6 @@
     SUBDIR += mod_fileiri
     SUBDIR += mod_gnutls
     SUBDIR += mod_h264_streaming
-    SUBDIR += mod_http2
     SUBDIR += mod_jk
     SUBDIR += mod_limitipconn2
     SUBDIR += mod_log_sql
@@ -648,7 +643,6 @@
     SUBDIR += owncloud
     SUBDIR += p5-AMF-Perl
     SUBDIR += p5-Acme-Monta
-    SUBDIR += p5-Amon2
     SUBDIR += p5-Any-Template
     SUBDIR += p5-Any-URI-Escape
     SUBDIR += p5-AnyEvent-HTTP
@@ -1098,7 +1092,6 @@
     SUBDIR += p5-HTTP-Session
     SUBDIR += p5-HTTP-Session-State-MobileAgentID
     SUBDIR += p5-HTTP-Session-Store-DBI
-    SUBDIR += p5-HTTP-Session2
     SUBDIR += p5-HTTP-Simple
     SUBDIR += p5-HTTP-SimpleLinkChecker
     SUBDIR += p5-HTTP-Size
@@ -1554,9 +1547,6 @@
     SUBDIR += phpmyfaq
     SUBDIR += phprecipebook
     SUBDIR += phpsysinfo
-    SUBDIR += phpvirtualbox
-    SUBDIR += phpvirtualbox-70
-    SUBDIR += phpvirtualbox-71
     SUBDIR += phpvirtualbox-72
     SUBDIR += phpvirtualbox-legacy
     SUBDIR += piwigo
@@ -1753,7 +1743,6 @@
     SUBDIR += py-django-otp
     SUBDIR += py-django-otp-yubikey
     SUBDIR += py-django-permissionedforms
-    SUBDIR += py-django-pglocks
     SUBDIR += py-django-photologue
     SUBDIR += py-django-picklefield
     SUBDIR += py-django-pipeline
@@ -2135,7 +2124,6 @@
     SUBDIR += py-yubal-api
     SUBDIR += pydio-cells
     SUBDIR += qdecoder
-    SUBDIR += qhttpengine
     SUBDIR += qt5-webchannel
     SUBDIR += qt5-webglplugin
     SUBDIR += qt5-websockets

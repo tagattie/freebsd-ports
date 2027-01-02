@@ -721,7 +721,6 @@
     SUBDIR += openrct2
     SUBDIR += opensfx
     SUBDIR += opensonic
-    SUBDIR += openspades
     SUBDIR += openssn
     SUBDIR += opensurge
     SUBDIR += openttd
@@ -1048,7 +1047,6 @@
     SUBDIR += wordwarvi
     SUBDIR += worldofpadman
     SUBDIR += wtf
-    SUBDIR += wxlauncher
     SUBDIR += xasteroids
     SUBDIR += xbat
     SUBDIR += xbill
@@ -1155,7 +1153,6 @@
     SUBDIR += zangband
     SUBDIR += zatacka
     SUBDIR += zaz
-    SUBDIR += zdoom
     SUBDIR += zhlt
     SUBDIR += zoom
     SUBDIR += ztrack

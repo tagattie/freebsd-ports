@@ -124,6 +124,7 @@
     SUBDIR += hdf5-110
     SUBDIR += hdf5-18
     SUBDIR += hdf5-21
+    SUBDIR += hdf5-23
     SUBDIR += healpix
     SUBDIR += helfem
     SUBDIR += hepmc3
@@ -179,7 +180,6 @@
     SUBDIR += m-aneos
     SUBDIR += madness
     SUBDIR += maeparser
-    SUBDIR += massxpert
     SUBDIR += mbdyn
     SUBDIR += mcpl
     SUBDIR += mcstas
@@ -288,7 +288,6 @@
     SUBDIR += polytope
     SUBDIR += precice
     SUBDIR += psi4
-    SUBDIR += pulseview
     SUBDIR += py-GPy
     SUBDIR += py-GPyOpt
     SUBDIR += py-HepMC3
